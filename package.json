@@ -1,0 +1,26 @@
+{
+  "name": "song-analyzer",
+  "version": "0.1.0",
+  "description": "Terminal app to analyze audio files and extract metadata",
+  "type": "module",
+  "private": false,
+  "bin": {
+    "song-analyzer": "src/index.ts"
+  },
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "analyze": "bun run src/index.ts analyze",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "commander": "^14.0.3",
+    "ink": "^7.0.3",
+    "music-metadata": "^11.12.3",
+    "react": "^19.2.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/react": "^19.2.15",
+    "typescript": "^6.0.3"
+  }
+}
